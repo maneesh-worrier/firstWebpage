@@ -1,25 +1,146 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>about - My Website</title>
+    <title>About - My Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        nav {
+            background-color: #172554;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 20px;
+        }
+
+        .about-card {
+            background: white;
+            max-width: 750px;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .about-card h2 {
+            color: #1e3a8a;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .about-card p {
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: auto;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+                font-size: 14px;
+            }
+
+            .about-card {
+                padding: 25px;
+            }
+
+            .about-card h2 {
+                font-size: 23px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>My Website</h1>
+    <header>
+        <h1>My Website</h1>
+    </header>
+
     <nav>
-        <a href="index.html">Home</a> |
-        <a href="about.html">About</a> |
-        <a href="scores.html">Services</a> |
-        <a href="gallery.html">Gallery</a> |
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="scores.html">Services</a>
+        <a href="gallery.html">Gallery</a>
         <a href="contact.html">Contact</a>
     </nav>
 
-    <h2>Welcome to the about Page</h2>
-    <p>this page is to know about the web app.</p>
-    <p>this web app is created to work on git. here we use basic git command to persorm tasks</p><br><br><br>
-    <p>2026 My Simple Website. All rights reserved.</p>
+    <main>
+        <div class="about-card">
+            <h2>Welcome to the About Page</h2>
+
+            <p>
+                This page helps you learn more about our web application.
+            </p>
+
+            <p>
+                This web application is created to practice working with Git.
+                Here, we use basic Git commands to perform different tasks
+                and understand version control.
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Simple Website. All rights reserved.</p>
+    </footer>
 
 </body>
 </html>
